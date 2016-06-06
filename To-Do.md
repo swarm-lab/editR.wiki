@@ -2,8 +2,7 @@
 
 - <strike>make a `.editR` config file</strike> (.editR config file already exists), add preview mode option (#15)
   - [x] add preview mode option to config file, default false
-  - [ ] emailed @jet1966 - awaiting description of intended behaviour [Louis]
-  - [ ] implement preview mode behaviour
+  - [ ] implement preview mode behaviour - find a way of clicking the button or calling the associated function on startup... better, find its eventual effect in the code (JavaScript/R ?)
 - make it work with interactive charts (bokeh and ggvis) (#10)
   - investigate (priority)
 - 'save on exit' hook (#9)
