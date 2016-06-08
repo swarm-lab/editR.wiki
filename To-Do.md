@@ -16,3 +16,4 @@ Unlisted issues:
 - should add a [`stopApp`](http://stackoverflow.com/questions/27365575/how-to-exit-a-shiny-app-and-return-a-value) function tied to the browser tab closing (or for Linux app the window closing), otherwise servers potentially build up and as more documents are used, become a CPU hog (surely?)
 - auto-save option (as Google Docs does)
 - option to turn off writing suggestions (not always appropriate/useful for writing)
+- tables have no spacing
